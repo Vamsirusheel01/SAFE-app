@@ -1,0 +1,7 @@
+{
+  "name": "SAFE: Suspicious Audio Filtering Engine",
+  "description": "A high-performance real-time cybersecurity dashboard that detects fraudulent or suspicious voice conversations using Gemini's native audio-to-text and advanced reasoning. Features live monitoring, confidence scoring, and historical logging.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
